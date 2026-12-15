@@ -86,7 +86,6 @@ export function SiteFooter() {
         <a href={`mailto:${BUSINESS_EMAIL}`}><Mail size={14} /> {BUSINESS_EMAIL}</a>
         <a href={`tel:${BUSINESS_PHONE_E164}`}><Phone size={14} /> {BUSINESS_PHONE_DISPLAY}</a>
         <a href="https://www.instagram.com/quietspace.organising/" target="_blank" rel="noopener noreferrer"><Instagram size={14} /> @quietspace.organising</a>
-        <Link href="/gallery/">Gallery</Link>
         <span>© {new Date().getFullYear()} Quiet Space</span>
       </div>
     </footer>
