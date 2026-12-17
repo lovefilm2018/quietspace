@@ -192,10 +192,10 @@ export const SEO_ROUTES: RouteSeo[] = [
   },
   {
     path: "/gallery/",
-    title: "Before & After Gallery | Quiet Space Home Organising",
+    title: "Gallery | Quiet Space Home Organising & Staging",
     description:
-      "See real kitchen, wardrobe & room transformations across Chichester, West Sussex & Hampshire. Calm minimalist organising without excess plastic bins.",
-    ogImage: `${SITE_URL}/images/quiet-space-real-crockery.webp`,
+      "Recent home organising, decluttering & property staging work in Chichester and West Sussex — synced automatically from @quietspace.organising on Instagram.",
+    ogImage: `${SITE_URL}/images/instagram/17956029969319825.webp`,
     breadcrumbs: [
       { name: "Home", path: "/" },
       { name: "Gallery", path: "/gallery/" },

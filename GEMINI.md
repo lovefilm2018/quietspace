@@ -132,6 +132,10 @@
   - Implemented build-time static pre-rendering (`vite build --ssr` + `scripts/prerender.mjs`) across all 12 canonical trailing-slash routes, `robots.txt`, `sitemap.xml`, `404.html`, and `LocalBusiness`/`Person`/`OfferCatalog`/`BreadcrumbList`/`FAQPage` JSON-LD.
   - Added 4 high-ROI landing pages (`/services/move-in-unpacking/`, `/services/downsizing-bereavement/`, `/areas/hampshire/`, `/areas/south-surrey/`), homepage trust strip, WhatsApp photo-review CTAs, FAQ accordion, flexible "Areas Covered" travel copy, `Magdalena Radzik` founder SEO, and Google Tag (`GTM-T94KTW7C`).
   - Submitted `sitemap.xml` in Google Search Console (12 pages discovered) and prepared Google Business Profile (Chichester SAB, Services, Logo & Product JPG assets) awaiting Magda's video verification and Wednesday feedback.
+- [x] **Phase 12: Instagram-Powered Gallery & Seedbox Daily Sync (December 2026):**
+  - Connected Meta Graph API (`QUIETSPACE_META_APP_ID`, `QUIETSPACE_META_APP_SECRET`, `QUIETSPACE_IG_USER_ID`, non-expiring `QUIETSPACE_META_PAGE_TOKEN` stored in `/storage/config/.env`) via quiet bridge Facebook Page.
+  - Built `scripts/sync_instagram.py` and `/storage/services/quietspace/daily_instagram_sync.sh` (cron `0 7 * * *`) to download new `@quietspace.organising` posts, optimise images to WebP (1080px + 480px thumb) and transcode videos via `ffmpeg` (720px max, CRF 29, faststart, 90s/25MB cap), verify `npm run build`, and push to `main` (triggering GitHub Pages deploy).
+  - Rebuilt `/gallery/` (`Gallery.tsx` + `InstagramGrid.tsx`) in the `qs-redesign` Japandi aesthetic with full captions/hashtags, on-site video playback (`preload="none"`), accessible carousel/video lightbox, and added `Gallery` to primary navigation (`SiteShell.tsx`).
 
 ---
 
