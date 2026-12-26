@@ -3,7 +3,7 @@ export const BUSINESS_EMAIL = "quietspace.chichester@gmail.com";
 export const BUSINESS_PHONE_E164 = "+447455020140";
 export const BUSINESS_PHONE_DISPLAY = "07455 020140";
 export const WHATSAPP_URL =
-  "https://wa.me/447455020140?text=Hello%20Magda%2C%20I%27d%20like%20to%20enquire%20about%20Quiet%20Space%20and%20share%20a%20few%20room%20photos.";
+  "https://wa.me/447455020140?text=Hello%20Magda%2C%20I%E2%80%99d%20like%20to%20book%20a%20consultation%20with%20you.%20I%20live%20in%20...%20and%20I%20need%20help%20with%20...";
 
 export type BreadcrumbItem = {
   name: string;
@@ -157,18 +157,6 @@ export const SEO_ROUTES: RouteSeo[] = [
     ],
   },
   {
-    path: "/services/downsizing-bereavement/",
-    title: "Downsizing & Bereavement Decluttering | West Sussex",
-    description:
-      "Gentle, discreet downsizing & bereavement house sorting in Chichester, Emsworth, Arundel & Petersfield. Respectful charity & family rehoming.",
-    ogImage: `${SITE_URL}/images/redesign/card-price-short-session.webp`,
-    breadcrumbs: [
-      { name: "Home", path: "/" },
-      { name: "Services & Prices", path: "/services/" },
-      { name: "Downsizing & Bereavement", path: "/services/downsizing-bereavement/" },
-    ],
-  },
-  {
     path: "/areas/hampshire/",
     title: "Home Organiser & Property Stager Hampshire | Quiet Space",
     description:
@@ -232,6 +220,7 @@ export function buildJsonLd(route: RouteSeo) {
       "@id": `${SITE_URL}/#business`,
       name: "Quiet Space",
       url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/favicon-192x192.png`,
       image: `${SITE_URL}/images/redesign/hero-wardrobe-empty.webp`,
       description:
         "Calm, non-judgemental home organising, decluttering, and occupied property staging in Chichester, West Sussex, Hampshire, and South Surrey.",

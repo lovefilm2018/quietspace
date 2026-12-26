@@ -60,7 +60,7 @@ export default function Home() {
           </div>
           <div className="qs-home-actions">
             <a className="qs-button" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-              <MessageCircle size={18} /> Free WhatsApp Photo Review
+              <MessageCircle size={18} /> Book a consultation
             </a>
             <Link className="qs-button qs-button-outline" href="/services/">
               Explore Services &amp; Prices <ArrowRight size={18} />

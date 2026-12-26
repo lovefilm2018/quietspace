@@ -9,8 +9,8 @@ const photoUrl = assetUrl("images/redesign/hero-folding-laundry.webp");
 const moments = [
   { img: "ill-moving-boxes", alt: "Stacked moving boxes beside a vase of leaves", title: "Moving to a new home?", text: "I can help you sort and organise your belongings before the move, then unpack and find the right place for everything in your new home." },
   { img: "ill-renovation-plan", alt: "A floor plan with colour swatches and a pencil", title: "Planning a renovation?", text: "A new space needs a new approach. Together, we can plan practical storage and a layout that works for you." },
-  { img: "ill-children-toys", alt: "A woven basket with soft toys, books and a wooden car", title: "Have your children outgrown their space?", text: "Let’s rethink their rooms, clothes and toys to suit their changing needs." },
-  { img: "ill-nursery-cot", alt: "A wooden cot with a teddy and folded blankets", title: "Is your family growing?", text: "Whether you’re welcoming a new partner or a baby, I can help you make room for your next chapter." },
+  { img: "ill-children-toys", alt: "A woven basket with soft toys, books and a wooden car", title: "Is your family growing or changing?", text: "Whether you’re welcoming a new partner or a baby, or your children have outgrown their rooms, clothes and toys, I can help you rethink your space for your next chapter." },
+  { img: "ill-downsizing", alt: "A speckled ceramic storage box with folded knitwear, stacked books and a trailing green plant", title: "Downsizing", text: "Makes moving to a smaller home easier—calmly deciding room by room what to keep and what to pass on." },
   { img: "ill-pantry-jars", alt: "Glass storage jars on a shelf beside a trailing plant", title: "Is your current organisation no longer working?", text: "I can help you create simple, practical systems that make everyday life easier." },
 ];
 

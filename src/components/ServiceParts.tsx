@@ -5,8 +5,6 @@ import { assetUrl } from "@/lib/assets";
 import "@/redesign.css";
 
 export const leafBulletUrl = assetUrl("images/redesign/leaf-bullet.webp");
-const sprigLeft = assetUrl("images/redesign/sprig-left.webp");
-const sprigRight = assetUrl("images/redesign/sprig-right.webp");
 
 const tabs = [
   { href: "/services/", label: "Pricing" },
@@ -14,7 +12,6 @@ const tabs = [
   { href: "/services/decluttering/", label: "Decluttering" },
   { href: "/services/staging/", label: "Home Staging" },
   { href: "/services/move-in-unpacking/", label: "Move-In Unpacking" },
-  { href: "/services/downsizing-bereavement/", label: "Downsizing" },
 ];
 
 export function ServiceTabs() {
@@ -39,11 +36,7 @@ export function ServiceTabs() {
 export function PageHead({ title, tagline }: { title: string; tagline: string }) {
   return (
     <header className="qs-page-head">
-      <div className="qs-page-head-row">
-        <img src={sprigLeft} alt="" aria-hidden="true" />
-        <h1>{title}</h1>
-        <img src={sprigRight} alt="" aria-hidden="true" />
-      </div>
+      <h1>{title}</h1>
       <p className="qs-tagline">{tagline}</p>
     </header>
   );

@@ -10,7 +10,6 @@ import AreaHampshire from "./pages/AreaHampshire";
 import AreaSouthSurrey from "./pages/AreaSouthSurrey";
 import Contact from "./pages/Contact";
 import Decluttering from "./pages/Decluttering";
-import DownsizingBereavement from "./pages/DownsizingBereavement";
 import Gallery from "./pages/Gallery";
 import Home from "./pages/Home";
 import MoveInUnpacking from "./pages/MoveInUnpacking";
@@ -40,8 +39,6 @@ function PageRoutes() {
       <Route path="/services/staging/" component={Staging} />
       <Route path="/services/move-in-unpacking" component={MoveInUnpacking} />
       <Route path="/services/move-in-unpacking/" component={MoveInUnpacking} />
-      <Route path="/services/downsizing-bereavement" component={DownsizingBereavement} />
-      <Route path="/services/downsizing-bereavement/" component={DownsizingBereavement} />
       <Route path="/areas/hampshire" component={AreaHampshire} />
       <Route path="/areas/hampshire/" component={AreaHampshire} />
       <Route path="/areas/south-surrey" component={AreaSouthSurrey} />

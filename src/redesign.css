@@ -145,9 +145,7 @@
 .qs-tab-active:hover { color: #fdfbf7; }
 
 .qs-page-head { width: min(1000px, calc(100% - 32px)); margin: 0 auto; padding: clamp(40px, 6vw, 80px) 0 12px; text-align: center; }
-.qs-page-head-row { display: flex; align-items: center; justify-content: center; gap: clamp(12px, 3vw, 40px); }
-.qs-page-head h1 { font-size: clamp(2.6rem, 8vw, 6rem); text-transform: uppercase; font-weight: 500; color: var(--qs-olive-dark); letter-spacing: .01em; }
-.qs-page-head img { width: clamp(46px, 9vw, 110px); height: auto; flex: none; }
+.qs-page-head h1 { font-size: clamp(2.8rem, 6vw, 5rem); font-weight: 600; color: var(--qs-ink); text-transform: none; letter-spacing: -0.01em; }
 .qs-tagline { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 14px auto 0; font-size: clamp(1rem, 2vw, 1.3rem); color: var(--qs-body); }
 .qs-tagline::before, .qs-tagline::after { content: ""; flex: 1; max-width: 140px; height: 1px; background: var(--qs-rule); }
 
