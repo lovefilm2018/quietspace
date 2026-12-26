@@ -138,7 +138,7 @@
 @media (max-width: 1100px) { .qs-footer-sprig { display: none; } }
 
 /* ---------- Service pages ---------- */
-.qs-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: min(900px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 0; }
+.qs-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: min(900px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 24px; }
 .qs-tab { padding: 9px 20px; border: 1px solid var(--qs-rule); border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--qs-body); transition: all .18s ease; }
 .qs-tab:hover { border-color: var(--qs-olive); color: var(--qs-olive-dark); }
 .qs-tab-active { background: var(--qs-olive); border-color: var(--qs-olive); color: #fdfbf7; }

@@ -2,7 +2,8 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { Route, Switch, Router } from "wouter";
+import { useEffect } from "react";
+import { Route, Switch, Router, useLocation } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import About from "./pages/About";
@@ -21,8 +22,18 @@ import { useRouteSeo } from "./seo/useRouteSeo";
 const rawBase = import.meta.env.BASE_URL || "/";
 const basePath = rawBase === "./" ? "" : rawBase.replace(/\/$/, "");
 
+function useScrollToTop() {
+  const [location] = useLocation();
+  useEffect(() => {
+    if (typeof window !== "undefined" && !window.location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    }
+  }, [location]);
+}
+
 function PageRoutes() {
   useRouteSeo();
+  useScrollToTop();
 
   return (
     <Switch>
