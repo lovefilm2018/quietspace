@@ -1,8 +1,9 @@
 /* Quiet Space — Home (client design): split hero, trust strip, and three service tiles beneath. */
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 import { SiteShell } from "@/components/SiteShell";
 import { SplitHero } from "@/components/SplitHero";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { assetUrl } from "@/lib/assets";
 import { WHATSAPP_URL } from "@/seo/routes";
 import "@/redesign.css";
@@ -60,12 +61,13 @@ export default function Home() {
           </div>
           <div className="qs-home-actions">
             <a className="qs-button" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-              <MessageCircle size={18} /> Book a consultation
+              <WhatsAppIcon size={18} /> Book a consultation
             </a>
             <Link className="qs-button qs-button-outline" href="/services/">
               Explore Services &amp; Prices <ArrowRight size={18} />
             </Link>
           </div>
+          <p className="qs-home-wa-note">Opens WhatsApp — free initial chat</p>
         </SplitHero>
 
         <section className="qs-trust-strip" aria-label="Why homeowners trust Quiet Space">

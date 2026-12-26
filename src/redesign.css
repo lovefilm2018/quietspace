@@ -230,6 +230,7 @@
 .qs-home-body p.qs-home-close { font-weight: 500; color: var(--qs-ink); margin-bottom: 0; }
 .qs-home-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
 .qs-split-home .qs-home-actions .qs-button { margin-top: 0; }
+.qs-split-copy p.qs-home-wa-note { font-family: var(--qs-sans); font-size: 0.85rem; font-weight: 400; color: var(--qs-olive); margin: 10px 0 0 18px; }
 .qs-button-outline { background: rgba(253, 251, 247, 0.72); color: var(--qs-olive-dark); border: 1px solid var(--qs-olive); }
 .qs-button-outline:hover { background: var(--qs-sage-wash); color: var(--qs-olive-dark); }
 @media (max-width: 860px) {
